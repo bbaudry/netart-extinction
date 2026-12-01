@@ -29,3 +29,5 @@ fx(hash) was a major platform for generative art. Launched on the Tezos blockcha
 ## Notes
 
 More details about the structure of fx(hash) and the fragility of generative NFT art: [fx(hash): Salvaging The Source Code of 28k Generative Artworks](https://arxiv.org/pdf/2611.29604). 
+
+As of December 2026, a few online galleries showcase the fx(hash) generative artworks: [https://killedbyapixel.github.io/fxhashArchive/](https://killedbyapixel.github.io/fxhashArchive/); [https://whitehash.m3000.io/](https://whitehash.m3000.io/)
